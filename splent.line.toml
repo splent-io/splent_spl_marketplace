@@ -2,7 +2,7 @@
 
 [line]
 name = "marketplace_spl"
-version = "1.1.1"
+version = "1.2.0"
 date = "2026-12-30"
 repository = "splent-io/splent_spl_marketplace"
 
@@ -14,8 +14,8 @@ file = "marketplace_spl.uvl"
 
 [runtime]
 gunicorn = ">=23,<24"
-splent_framework = "1.47.0"
-splent_cli = "1.96.2"
+splent_framework = "1.49.0"
+splent_cli = "1.98.0"
 
 [features.session_filesystem]
 package = "splent_io/splent_feature_session_filesystem"
@@ -51,7 +51,7 @@ version = "v0.6.2"
 
 [features.signup]
 package = "splent_io/splent_feature_signup"
-version = "v0.7.1"
+version = "v0.8.0"
 
 [features.marketplace]
 package = "splent_io/splent_feature_marketplace"
@@ -83,7 +83,7 @@ always = true
 
 [features.auth]
 package = "splent_io/splent_feature_auth"
-version = "v1.30.2"
+version = "v1.31.0"
 always = true
 
 [features.admin]
