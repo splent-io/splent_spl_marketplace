@@ -5,7 +5,7 @@ owner = "drorganvidez"
 
 [spl.uvl]
 mirror = "uvlhub.io"
-doi = "10.5281/zenodo.23282644"
+doi = "10.5281/zenodo.25838316"
 concept_doi = ""
-version = "2"
+version = "5"
 file = "marketplace_spl.uvl"
