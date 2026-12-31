@@ -2,7 +2,7 @@
 
 [line]
 name = "marketplace_spl"
-version = "1.6.0"
+version = "1.6.1"
 date = "2026-12-31"
 repository = "splent-io/splent_spl_marketplace"
 
@@ -23,7 +23,7 @@ version = "v1.3.2"
 
 [features.reset]
 package = "splent_io/splent_feature_reset"
-version = "v2.7.0"
+version = "v2.7.1"
 needs = [
     "mail",
 ]
